@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#234536">
+    <meta name="robots" content="noindex">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Audit what you own, decide what can go, and list what to buy.">
+    <title>Enough</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <script>
+      try {
+        var theme = localStorage.getItem('enough-theme') || 'system'
+        var dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch (error) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-BUy5E52u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-De-PNJtw.css">
+  </head>
+  <body>
+    <div id="app">Loading your house…</div>
+    <noscript>Enough needs JavaScript. Your list stays in this browser.</noscript>
+  </body>
+</html>
